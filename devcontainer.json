@@ -1,0 +1,21 @@
+{
+    "name":"Entorno para XML",
+    "build":{
+        "dockerfile": "Dockerfile"
+    },
+    //Extensiones que se instalaran automaticamnete en el VS Code del contenedor
+    "customizations": {
+        "vscode":{
+            "extensions": [
+                "ms-python.python",         //soporte oficila de Python
+                "ms-python.vscode-pylance", // autocompletado inteligente
+                "eamodio.gitlens"           // utilidades para Git (opcional)
+                ],
+            "settings": {
+                "python.defaultInterpreterPath": "python"
+            }
+        }
+    },
+    // usuario no-root para evitar problemas de permisos de archivos
+    "remoteUser":"vscode"
+}
