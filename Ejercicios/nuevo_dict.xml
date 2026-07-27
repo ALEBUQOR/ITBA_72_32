@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<catalogo>
+	<producto id="201">
+		<nombre>Teclado Mecánico</nombre>
+		<precio>80</precio>
+	</producto>
+</catalogo>
